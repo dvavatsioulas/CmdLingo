@@ -1,2 +1,5 @@
 build/
 .DS_Store
+
+# /brag-slim launch video output (video, frames, Chrome profile)
+brag-output*/
